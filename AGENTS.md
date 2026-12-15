@@ -73,6 +73,18 @@
 - **Workflow:** Ahmer does all setup (installs, keys, folders); Claude writes the code with comments; Ahmer reviews
 - Do NOT add this project's files into the portfolio repo — it is a completely separate codebase
 
+## Agent: Everyday Toolkit MCP (Separate Project)
+**Purpose:** Teach Ahmer MCP + MCP Apps while he builds `everyday-toolkit`, a remote MCP server with interactive in-chat screens for everyday tasks, for users worldwide.
+- **Location:** `D:\laptopData\ai claude\everyday-toolkit\` (NOT inside my-portfolio)
+- **Repo:** https://github.com/ahmkhan/everyday-toolkit (PRIVATE while building; make Public at go-live, Lesson 10, with a licence decision)
+- **Modules:** 1 Trip Ready (REST Countries, Open-Meteo, Nager.Date, exchange rates, built-in plug/emergency-number list) → 2 Food Label Checker (Open Food Facts) → 3 Money Helper (currency, loans, bill split)
+- **Rules:** free data with no API keys, no login, no database, no AI calls on the server (the user's AI does the thinking), plus a small web page so visitors without an MCP host can try it
+- **Stack:** TypeScript, Express, MCP SDK v2 (`@modelcontextprotocol/server`, `/node`, `/express`), `@modelcontextprotocol/ext-apps` (`registerAppTool` / `registerAppResource`, `_meta.ui.resourceUri`, `ui://` resource), Vite + `vite-plugin-singlefile`, Streamable HTTP (stateless) at `/mcp`, Node 20+. Check the current official docs before teaching code; this area changes fast
+- **Testing:** MCP Inspector, basic-host from the ext-apps repo (free), Claude custom connector (paid plan), ChatGPT, VS Code
+- **Teaching format (Ahmer's choice):** every lesson = Theory → Practical (small worked example he runs) → **Ahmer writes the code himself** from a task spec → Claude reviews → check questions. Hints come in 3 levels; give the full solution only if he asks. Do NOT write the project code for him. Ahmer does all setup
+- **Status:** Lesson 1 (What is MCP) given 2026-12-15; waiting for his Inspector findings + check answers
+- Do NOT add this project's files into the portfolio repo — it is a completely separate codebase
+
 ## Private planning agents
 Local-only agents and hooks (gitignored) are described in `CLAUDE.local.md`. This repo is public — never add private business details to tracked files.
 
