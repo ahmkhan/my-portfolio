@@ -177,6 +177,15 @@ Topics covered so far:
 
 > This section will be updated as learning progresses.
 
+## Everyday Toolkit MCP Project — IN PROGRESS (started 2026-12-15)
+- **Location:** `D:\laptopData\ai claude\everyday-toolkit\`
+- **Repo:** https://github.com/ahmkhan/everyday-toolkit (private while building; public at go-live)
+- **What:** one remote MCP server with MCP Apps screens for everyday tasks, for users worldwide; grows module by module: Trip Ready → Food Label Checker → Money Helper. Free no-key data, no login, no database, no AI calls on the server.
+- **Course:** 12 lessons. 1–2 MCP basics, 3–5 Trip Ready tools, 6 remote HTTP, 7–8 MCP Apps screen, 9 production basics, 10 deploy to Render + test in hosts, 11 try-it page + portfolio card, 12+ modules 2 and 3.
+- **Teaching format:** Theory → Practical → Ahmer codes himself → Claude reviews → check questions (details in AGENTS.md).
+- **Status:** repo created + cloned (Node v22). Lesson 1 given 2026-12-15 (practical: MCP Inspector + official "Everything" server); waiting for Ahmer's findings + answers, then Lesson 2 (first MCP server).
+- **Portfolio card:** only once it is live (Lesson 11).
+
 ## Private product planning
 This repo is public. Any private planning lives in `CLAUDE.local.md` (gitignored, loaded automatically) and local memory — never copy it into CLAUDE.md, AGENTS.md or other tracked files.
 
