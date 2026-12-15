@@ -173,6 +173,8 @@ Topics covered so far:
 - **Product direction & go-to-market fit** — validation-first vs. self-serve; choosing inbound channels (website content, marketplaces, plugin directories, freelance platforms) that fit your own strengths; AI agents that draft marketing for human approval
 - **Static marketing site + brand basics** — plain HTML/CSS site with light/dark mode, plain-language privacy policy and terms for a beta, security headers, sitemap; logo design as SVG (concepts → refinement → one-colour print version)
 
+- **MCP + MCP Apps** — learning in progress (started 2026-12-15) by building the Everyday Toolkit MCP server (see below)
+
 > This section will be updated as learning progresses.
 
 ## Private product planning
